@@ -24,6 +24,16 @@ A highly available web app on AWS, built entirely with Terraform.
 
 Tools: AWS, Terraform, Git, GitHub
 
+### 🚀 [Automated AWS Deployment with Docker & GitHub Actions](https://github.com/Ritika-work2025/aws-devops-portfolio)
+
+Push code to GitHub and the website updates itself on AWS in about 2 minutes.
+
+- **CI/CD:** GitHub Actions runs tests, builds the Docker image, deploys to EC2 and checks the site is healthy
+- **Infrastructure as Code:** Terraform creates the EC2 server, security group, SSH key and Elastic IP
+- **Docker + Nginx:** app runs in a non-root container behind an Nginx reverse proxy
+- **Cost-aware:** the whole setup is torn down with `terraform destroy` when not in use
+
+Tools: AWS EC2, Terraform, Docker, GitHub Actions, Nginx, Python
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
