@@ -13,6 +13,17 @@
 
 Welcome! Below are some of the hands-on projects I’ve built while working with DevOps tools, cloud platforms, and automation technologies.
 
+### 🐮 [Wisecow on Kubernetes with CI/CD](https://github.com/Ritika-work2025/wisecow)
+
+A small web app packed with Docker and run on Kubernetes with HTTPS. The original app is by nyrahul; I built the deployment around it.
+
+- **Docker + Kubernetes:** app runs as 2 pods behind a Service
+- **HTTPS:** Traefik Ingress with a self-signed TLS certificate
+- **CI/CD:** GitHub Actions builds the image, pushes it to GHCR and deploys it to a local cluster through a self-hosted runner
+- **Bash scripts:** one checks CPU, memory, disk and processes; the other checks if the app is up or down
+
+Tools: Docker, Kubernetes, Traefik, GitHub Actions, Bash
+
 ### [Auto-Scaling Web App on AWS with Terraform](https://github.com/Ritika-work2025/-terraform-aws-autoscaling-webapp)
 
 A highly available web app on AWS, built entirely with Terraform.
@@ -34,6 +45,19 @@ Push code to GitHub and the website updates itself on AWS in about 2 minutes.
 - **Cost-aware:** the whole setup is torn down with `terraform destroy` when not in use
 
 Tools: AWS EC2, Terraform, Docker, GitHub Actions, Nginx, Python
+
+### 💰 [AWS Cost Scanner](https://github.com/Ritika-work2025/aws-cost-scanner)
+
+A read-only Python tool that finds forgotten AWS resources that still cost money.
+
+- Scans every enabled AWS region for unattached EBS volumes and unused Elastic IPs
+- Shows an estimated monthly cost for each one
+- Set to run daily with GitHub Actions
+- Only reports; it never stops or deletes anything
+
+Tools: Python, boto3, AWS, GitHub Actions
+
+
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
